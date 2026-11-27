@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Shadai - Restaurante</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #1a1a1a; color: #ffffff; line-height: 1.6; }
+        
+        /* --- ENCABEZADO --- */
+        header { 
+            background: linear-gradient(135deg, #b31217, #e52d27); 
+            text-align: center; 
+            padding: 50px 20px; 
+            border-bottom: 5px solid #ffcc00;
+        }
+        header h1 { font-size: 3.5rem; text-transform: uppercase; letter-spacing: 2px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        header p { font-size: 1.2rem; margin-top: 10px; font-weight: bold; color: #ffcc00; }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+
+        /* --- SECCIONES DEL MENÚ --- */
+        .menu-section { margin-bottom: 50px; }
+        .menu-section h2 { 
+            text-align: center; 
+            font-size: 2.5rem; 
+            margin-bottom: 30px; 
+            color: #ffcc00; 
+            text-transform: uppercase;
+            border-bottom: 2px dashed #ffcc00;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .section-title-wrapper { text-align: center; }
+
+        /* --- TARJETAS DE PLATOS --- */
+        .menu-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 20px; 
+        }
+        .menu-item { 
+            background-color: #2a2a2a; 
+            padding: 20px; 
+            border-radius: 10px; 
+            border-left: 5px solid #b31217;
+            transition: transform 0.3s ease;
+        }
+        .menu-item:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(179, 18, 23, 0.3); }
+        
+        .item-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .item-name { font-weight: bold; font-size: 1.2rem; color: #ffffff; }
+        .item-price { background-color: #ffcc00; color: #1a1a1a; padding: 5px 10px; border-radius: 5px; font-weight: bold; }
+        .item-desc { font-size: 0.9rem; color: #bbbbbb; }
+
+        /* --- AVISO PARA LLEVAR --- */
+        .notice { 
+            background-color: #b31217; 
+            text-align: center; 
+            padding: 20px; 
+            font-size: 1.2rem; 
+            font-weight: bold; 
+            border-radius: 10px;
+            margin-top: 30px;
+            border: 2px solid #ffcc00;
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        footer { 
+            background-color: #111; 
+            text-align: center; 
+            padding: 30px 20px; 
+            margin-top: 50px; 
+            border-top: 2px solid #ffcc00;
+        }
+        footer p { color: #888; margin-bottom: 10px; }
+        .btn-whatsapp { 
+            display: inline-block; 
+            background-color: #25D366; 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            font-size: 1.1rem;
+            margin-top: 15px;
+            transition: background 0.3s ease;
+        }
+        .btn-whatsapp:hover { background-color: #128C7E; }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>El Shadai</h1>
+        <p>Las mejores hamburguesas y salchipapas de la ciudad</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- SECCIÓN: HAMBURGUESAS -->
+        <div class="menu-section">
+            <div class="section-title-wrapper"><h2>Burguer</h2></div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Clásica</span>
+                        <span class="item-price">S/ 10.00</span>
+                    </div>
+                    <p class="item-desc">Carne artesanal con lechuga y tomate.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Cheese</span>
+                        <span class="item-price">S/ 12.00</span>
+                    </div>
+                    <p class="item-desc">Carne artesanal con queso, lechuga y tomate.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Royal</span>
+                        <span class="item-price">S/ 13.00</span>
+                    </div>
+                    <p class="item-desc">Carne artesanal con queso, jamón, huevo, lechuga y tomate.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Alo Pobre</span>
+                        <span class="item-price">S/ 13.00</span>
+                    </div>
+                    <p class="item-desc">Carne artesanal con jamón, huevo, lechuga y tomate.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Mixto</span>
+                        <span class="item-price">S/ 13.00</span>
+                    </div>
+                    <p class="item-desc">Carne artesanal con jamón, huevo y lechuga.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Bravaza</span>
+                        <span class="item-price">S/ 18.00</span>
+                    </div>
+                    <p class="item-desc">Carne artesanal con queso, jamón, tomate, tocino, chorizo, huevo, lechuga y papas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN: CHICKEN BURGUER -->
+        <div class="menu-section">
+            <div class="section-title-wrapper"><h2>Chicken Burguer</h2></div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Clásica</span>
+                        <span class="item-price">S/ 10.00</span>
+                    </div>
+                    <p class="item-desc">Pollo deshilachado, lechuga, tomate y papas.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Cheese</span>
+                        <span class="item-price">S/ 12.00</span>
+                    </div>
+                    <p class="item-desc">Pollo deshilachado, queso, lechuga y tomate.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Royal</span>
+                        <span class="item-price">S/ 13.00</span>
+                    </div>
+                    <p class="item-desc">Pollo deshilachado, queso, jamón, huevo, lechuga y tomate.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Bravaza</span>
+                        <span class="item-price">S/ 18.00</span>
+                    </div>
+                    <p class="item-desc">Pollo deshilachado, lechuga, queso, jamón, tocino, huevo, tomate y papas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN: SALCHIPAPAS -->
+        <div class="menu-section">
+            <div class="section-title-wrapper"><h2>Salchipapas</h2></div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Clásica</span><span class="item-price">S/ 9.00</span></div>
+                    <p class="item-desc">Hot dog + papas fritas.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Alo Pobre</span><span class="item-price">S/ 13.00</span></div>
+                    <p class="item-desc">Hot dog + papas fritas + plátano y huevo.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Choripapa</span><span class="item-price">S/ 13.00</span></div>
+                    <p class="item-desc">Hot dog + papas fritas + chorizo.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Salchipollo</span><span class="item-price">S/ 15.00</span></div>
+                    <p class="item-desc">Hot dog + papas fritas + pecho broaster.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN: ALITAS -->
+        <div class="menu-section">
+            <div class="section-title-wrapper"><h2>Alitas</h2></div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">BBQ</span><span class="item-price">S/ 15.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Maracuya</span><span class="item-price">S/ 15.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Acevichada</span><span class="item-price">S/ 17.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Thai</span><span class="item-price">S/ 16.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Búfalo</span><span class="item-price">S/ 17.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Ronda de Alitas</span><span class="item-price">S/ 45.00</span></div>
+                    <p class="item-desc">3 salsas + porción de papas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN: POLLO BROASTER -->
+        <div class="menu-section">
+            <div class="section-title-wrapper"><h2>Pollo Broaster</h2></div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Alitas</span><span class="item-price">S/ 10.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Encuentro</span><span class="item-price">S/ 13.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Pecho</span><span class="item-price">S/ 14.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Súper Pollo</span><span class="item-price">S/ 17.00</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN: BEBIDAS -->
+        <div class="menu-section">
+            <div class="section-title-wrapper"><h2>Bebidas y Refrescos</h2></div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Coca Cola / Inca Kola</span><span class="item-price">S/ 3.50</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Limonada</span><span class="item-price">S/ 9.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Chicha Morada</span><span class="item-price">S/ 8.00</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header"><span class="item-name">Frappe Oreo / Moka / Caramelo</span><span class="item-price">S/ 10.90</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AVISO -->
+        <div class="notice">
+            ⚠️ TODO PEDIDO PARA LLEVAR TIENE UN COSTO ADICIONAL DE S/ 1.00
+        </div>
+
+    </div>
+
+    <!-- PIE DE PÁGINA Y CONTACTO -->
+    <footer>
+        <p>© 2024 El Shadai - Todos los derechos reservados.</p>
+        <p>Haz tu pedido directo a nuestro WhatsApp</p>
+        <!-- CAMBIA EL NÚMERO DE TELÉFONO EN EL ENLACE DE ABAJO -->
+        <a href="https://wa.me/51999999999" class="btn-whatsapp" target="_blank">📱 Pedir por WhatsApp</a>
+    </footer>
+
+</body>
+</html>
